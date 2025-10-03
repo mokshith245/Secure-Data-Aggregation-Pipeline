@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+*.egg
+
+# Environment
+.env
+*.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (generated)
+pipeline/sample_data/*.csv
+pipeline/sample_data/*.json
+pipeline/sample_data/*.xml
+pipeline/sample_data/*.parquet
+pipeline/sample_data/*.xlsx
+pipeline/sample_data/*.db
+
+# Database
+*.db
+*.sqlite3
+
+# .NET
+dashboard/SecureDataDashboard/bin/
+dashboard/SecureDataDashboard/obj/
+dashboard/SecureDataDashboard/*.db
+
+# ML models
+pipeline/ml/models/
+*.h5
+*.keras
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
